@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Pulse Magazine - Subscribe</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<ul class="navbar">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="sections.html">Sections</a></li>
+    <li><a href="subscribe.html">Subscribe</a></li>
+</ul>
+
+<div class="section">
+    <h1>Subscribe to Pulse</h1>
+    <p class="section-intro">
+        Choose your favourite topics and how often you want updates. Our basic email
+        newsletter is free.
+    </p>
+</div>
+
+<div class="subscription-layout">
+
+    <!-- SUBSCRIPTION FORM -->
+    <div class="subscription-form">
+        <form>
+
+            <fieldset>
+                <legend>Contact Details</legend>
+                <label>Full Name:
+                    <input type="text" name="name">
+                </label>
+                <label>Email Address:
+                    <input type="email" name="email">
+                </label>
+            </fieldset>
+
+            <fieldset>
+                <legend>Topics You Like</legend>
+                <label><input type="checkbox" name="topics" value="tech"> Technology</label>
+                <label><input type="checkbox" name="topics" value="world"> World News</label>
+                <label><input type="checkbox" name="topics" value="business"> Business</label>
+                <label><input type="checkbox" name="topics" value="sports"> Sports</label>
+                <label><input type="checkbox" name="topics" value="ent"> Entertainment</label>
+                <label><input type="checkbox" name="topics" value="science"> Science & Environment</label>
+            </fieldset>
+
+            <fieldset>
+                <legend>Delivery Options</legend>
+                <p><strong>Frequency:</strong></p>
+                <label><input type="radio" name="frequency" value="daily"> Daily Briefing</label>
+                <label><input type="radio" name="frequency" value="weekly"> Weekly Digest</label>
+                <label><input type="radio" name="frequency" value="monthly"> Monthly Highlights</label>
+
+                <p><strong>Format:</strong></p>
+                <label>Preferred Format:
+                    <select name="format">
+                        <option value="email">Email Newsletter</option>
+                        <option value="pdf">Printable PDF</option>
+                        <option value="mobile">Mobile-Friendly Version</option>
+                    </select>
+                </label>
+            </fieldset>
+
+            <fieldset>
+                <legend>Extra Notes</legend>
+                <label>Anything specific you’d like to see?
+                    <textarea name="notes" rows="4" cols="40"></textarea>
+                </label>
+            </fieldset>
+
+            <div class="form-buttons">
+                <input type="submit" value="Start Subscription" class="btn-primary">
+                <input type="reset" value="Reset Form" class="btn-secondary">
+            </div>
+
+        </form>
+    </div>
+
+    <!-- SUBSCRIPTION BENEFITS -->
+    <div class="subscription-benefits">
+        <h2>Why Subscribe?</h2>
+        <ul>
+            <li>Hand-picked stories across all major topics.</li>
+            <li>No spam – only 1 email at your chosen frequency.</li>
+            <li>Early access to long reads and special issues.</li>
+            <li>Invitations to online events and Q&A sessions.</li>
+        </ul>
+
+        <h2>Plans Overview</h2>
+        <table class="plans-table" border="1" cellpadding="6" cellspacing="0">
+            <tr>
+                <th>Plan</th>
+                <th>Price</th>
+                <th>Includes</th>
+            </tr>
+            <tr>
+                <td>Free Newsletter</td>
+                <td>₹0</td>
+                <td>Weekly digest + breaking news alerts</td>
+            </tr>
+            <tr>
+                <td>Premium Monthly</td>
+                <td>₹199 / month</td>
+                <td>All free features + exclusive long reads</td>
+            </tr>
+            <tr>
+                <td>Annual Pass</td>
+                <td>₹1999 / year</td>
+                <td>Premium access + archive of past issues</td>
+            </tr>
+        </table>
+    </div>
+
+</div>
+
+<p class="footer">You can unsubscribe anytime with a single click.</p>
+
+</body>
+</html>
